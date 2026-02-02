@@ -1,0 +1,19 @@
+{
+    "name": "solar-stripe-2",
+    "displayName": "SolarStripe2 (Local)",
+    "description": "Local SolarStripe2 theme extracted from JSON",
+    "version": "0.0.1",
+    "publisher": "local",
+    "engines": {
+        "vscode": "^1.60.0"
+    },
+    "contributes": {
+        "themes": [
+            {
+                "label": "SolarStripe2",
+                "uiTheme": "vs-dark",
+                "path": "./SolarStripe2-theme.json"
+            }
+        ]
+    }
+}
