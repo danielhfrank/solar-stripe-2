@@ -1,7 +1,7 @@
 {
     "name": "solar-stripe-2",
-    "displayName": "SolarStripe2 (Local)",
-    "description": "Local SolarStripe2 theme extracted from JSON",
+    "displayName": "SolarStripe2",
+    "description": "Frankentheme rises again",
     "version": "0.0.1",
     "publisher": "local",
     "engines": {
